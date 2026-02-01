@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs
+*.log
+linkedin_bot.log
+
+# Browser Data/Profiles
+linkedin_profile/
+chromedriver.exe
+undetected_chromedriver/
+
+# OS Files
+.DS_Store
+Thumbs.db
